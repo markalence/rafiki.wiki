@@ -8,7 +8,7 @@
 
 ## Project brief:
 
-A common objective across university faculties is improving engagement between students and their course material. 
+A common objective across universities and their faculties is improving engagement between students and their course material. 
 
 The aim of Rafiki is to improve active engagement between students and their course material by providing students with the ability to get the most out of the resources and insights provided by lectures, tutorials and practical sessions through Q/A posting and student discussion forums. The application further closes the gap between students and the assistance they need by allowing for direct communication between students and course facilitators such as tutors and lecturers.  
 
