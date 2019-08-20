@@ -55,4 +55,9 @@ The mobile Android device is host to and responsible for the Rafiki mobile APK. 
 
 The Google cloud servers contains several elements. The Firebase console component is essential for managing the services/analytics that Google Firebase provides but it is also crucial for managing data requests from the Rafiki mobile application. The console communicates with the Cloud Firestore database which has a container for storing all relevant information created by the Rafiki application as collections. Lastly the Google cloud servers contain the Google Cloud console which facilitates the utilisation of Google Cloud Services. This console does not explicitly make use of a database component.
 
- 
+### Scenario: Use case diagram
+
+The scenario view of this project currently includes two agents. The Rafiki system and the Rafiki user. 
+![WitsRewards Use Case Diagram (1)](https://user-images.githubusercontent.com/47977629/63335176-302a2300-c33d-11e9-89db-46626c8e75c4.png)
+
+Currently, the user is firstly provided with the functionality to register and login into the Rafiki application. The user is secondly able to post questions about currently posted course events. Furthermore, the user can scan QR codes which will in future allow them to check in to course events using provided QR codes.
