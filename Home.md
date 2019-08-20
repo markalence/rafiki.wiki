@@ -42,6 +42,8 @@ The Firebase console and Google Cloud components are independent in nature and h
 
 ### Physical view: Deployment diagram
 
+![Deployment Diagram (1)](https://user-images.githubusercontent.com/47977629/63332942-d0317d80-c338-11e9-8585-bb82d3c4b66f.png)
+
 The deployment diagram observed is comprised of two major devices, the mobile Android device and the Google servers which communicate over a HTTP/SSL connection.
 
 The mobile Android device is host to and responsible for the Rafiki mobile APK. Within the Rafiki application there are several components that provide the core functionality of the application and are responsible for communication with Google Firebase and Google Cloud.
