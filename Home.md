@@ -36,6 +36,9 @@ Furthermore, the 3-tier style overall tends itself to faster performance, a less
 ### Development view: Component diagram
 The Rafiki Android mobile application is simplistic in its make-up. 
 
+![Component diagram (1)](https://user-images.githubusercontent.com/47977629/63333698-23f09680-c33a-11e9-89a5-a154c758087f.png)
+
+
 The mobile application contains most of the logic and computational responsibilities. The application component of the system contains several realizations that contain the core functionality of the application. The application component communicates with the Firebase console component and Google Cloud component through the respective Google Firebase and Google Cloud APIs.  
 
 The Firebase console and Google Cloud components are independent in nature and handle all provided services/analytics. The Firebase console component further handles data requests by communicating through a NoSQL interface with the Cloud Firestore database component which is responsible for storing all Rafiki logic data and user data. 
