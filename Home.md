@@ -1,5 +1,7 @@
 # Welcome to the Rafiki Wiki!
 
+[![Build Status](https://travis-ci.org/markalence/rafiki.svg?branch=master)](https://travis-ci.org/markalence/rafiki)
+
 ## Project members:
 * Noah Savadier
 * Daniel Hewlett
