@@ -60,4 +60,4 @@ The Google cloud servers contains several elements. The Firebase console compone
 The scenario view of this project currently includes two agents. The Rafiki system and the Rafiki user. 
 ![WitsRewards Use Case Diagram (1)](https://user-images.githubusercontent.com/47977629/63335176-302a2300-c33d-11e9-89db-46626c8e75c4.png)
 
-Currently, the user is firstly provided with the functionality to register and login into the Rafiki application. The user is secondly able to post questions about currently posted course events. Furthermore, the user can scan QR codes which will in future allow them to check in to course events using provided QR codes.
+Currently, the user is firstly provided with the functionality to register and login into the Rafiki application. The user is secondly able to post questions about currently posted course events. Furthermore, the user can scan QR codes which will in future allow them to check in to course events using provided QR codes and potentially earn them course points.
