@@ -26,6 +26,8 @@ The Rafiki application will heavily utilize the Firebase support package develop
 
 ## High level documentation:
 ### Architectural Style: 3-tier
+![Architecture (1)](https://user-images.githubusercontent.com/47977629/63334066-dd4f6c00-c33a-11e9-97e2-3432cfb49431.png)
+
 
 The 3-tier architectural style is well suited for the Rafiki system. Due to the nature of the application, the necessities required include some form of middle-management services (to handle user registration, event handling, database communication, etc) and a real-time database for storing application and user data. A 3-tier style therefore is suitable. 
 
