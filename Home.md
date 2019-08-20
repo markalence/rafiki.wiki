@@ -30,4 +30,22 @@ The Rafiki application will heavily utilize the Firebase support package develop
 The 3-tier architectural style is well suited for the Rafiki system. Due to the nature of the application, the necessities required include some form of middle-management services (to handle user registration, event handling, database communication, etc) and a real-time database for storing application and user data. A 3-tier style therefore is suitable. 
 
 Furthermore, the 3-tier style overall tends itself to faster performance, a less complex development environment and greater scalability.
+
+
+## 4+1 Architectural view model
+### Development view: Component diagram
+The Rafiki Android mobile application is simplistic in its make-up. 
+
+The mobile application contains most of the logic and computational responsibilities. The application component of the system contains several realizations that contain the core functionality of the application. The application component communicates with the Firebase console component and Google Cloud component through the respective Google Firebase and Google Cloud APIs.  
+
+The Firebase console and Google Cloud components are independent in nature and handle all provided services/analytics. The Firebase console component further handles data requests by communicating through a NoSQL interface with the Cloud Firestore database component which is responsible for storing all Rafiki logic data and user data. 
+
+### Physical view: Deployment diagram
+
+The deployment diagram observed is comprised of two major devices, the mobile Android device and the Google servers which communicate over a HTTP/SSL connection.
+
+The mobile Android device is host to and responsible for the Rafiki mobile APK. Within the Rafiki application there are several components that provide the core functionality of the application and are responsible for communication with Google Firebase and Google Cloud.
+
+The Google cloud servers contains several elements. The Firebase console component is essential for managing the services/analytics that Google Firebase provides but it is also crucial for managing data requests from the Rafiki mobile application. The console communicates with the Cloud Firestore database which has a container for storing all relevant information created by the Rafiki application as collections. Lastly the Google cloud servers contain the Google Cloud console which facilitates the utilisation of Google Cloud Services. This console does not explicitly make use of a database component.
+
  
