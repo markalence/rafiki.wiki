@@ -1,4 +1,4 @@
-# Welcome to the WitsRewards Wiki!
+# Welcome to the Rafiki Wiki!
 
 ## Project members:
 * Noah Savadier
