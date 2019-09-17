@@ -64,7 +64,8 @@ Currently, the user is firstly provided with the functionality to register and l
 
 
 ### Process view: Activity diagram
-![Activity Diagram (1)](https://user-images.githubusercontent.com/47977629/63336530-944de680-c33f-11e9-85cd-27d49ee5adf3.png)
+![Activity Diagram](https://user-images.githubusercontent.com/47977629/65032913-65c62a00-d944-11e9-8a66-dec7ea345ad4.png)
+
 
 The above activity diagram is a graphical representation of process flow, from activity to activity, of the current functionality of the Rafiki Android mobile application. 
 
