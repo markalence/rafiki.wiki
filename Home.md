@@ -62,7 +62,9 @@ The scenario view of this project currently includes three agents. The Rafiki sy
 ![WitsRewards Use Case Diagram](https://user-images.githubusercontent.com/47977629/66825999-b7fe6900-ef4b-11e9-8e86-4f1d0ee372c1.png)
 
 
-Currently, the user is firstly provided with the functionality to register and login into the Rafiki application. The user is secondly able to post questions about currently posted course events. Furthermore, the user can scan QR codes which will in future allow them to check in to course events using provided QR codes and potentially earn them course points.
+Currently, the user is firstly provided with the functionality to register and login into the Rafiki application. The user is secondly able to post questions about currently posted course events. Furthermore, the user can scan QR codes which will in future allow them to check in to course events using provided QR codes and potentially earn them course points. Users may now also see answers to posted questions. Users also receive push notifications about certain events and can observe all upcoming events by subscribing to a course.
+
+Furthermore tutors are now comprised into the application and can register/login. The functionality provided to them includes viewing posted questions and answering them.
 
 
 ### Process view: Activity diagram
