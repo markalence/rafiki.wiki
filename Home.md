@@ -79,6 +79,8 @@ Once present at the home screen, the user will be presented with previously post
 
 If the user chooses question services then they will provided with the related text fields to do so. Similarly if QR code services is chosen, the camera application will open and the user will be able to scan QR codes. Lastly, the user can view upcoming events in the event services activity.
 
+Users can now post/answer/observe posted questions relevant to the course.
+
 ### Logical view: Class diagram
 
 The logical view of the system is concerned with the overall functionality that is provided to the user from a class perspective.
