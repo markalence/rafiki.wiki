@@ -58,7 +58,7 @@ The Google cloud servers contains several elements. The Firebase console compone
 
 ### Scenario: Use case diagram
 
-The scenario view of this project currently includes two agents. The Rafiki system and the Rafiki user. 
+The scenario view of this project currently includes three agents. The Rafiki system, the Rafiki user (student) and the Rafiki (course) tutors/lecturers. 
 ![WitsRewards Use Case Diagram](https://user-images.githubusercontent.com/47977629/66825999-b7fe6900-ef4b-11e9-8e86-4f1d0ee372c1.png)
 
 
