@@ -3,6 +3,8 @@
 [![Build Status](https://travis-ci.org/markalence/rafiki.svg?branch=master)](https://travis-ci.org/markalence/rafiki)
 [![Coverage Status](https://coveralls.io/repos/github/markalence/rafiki/badge.svg?branch=master)](https://coveralls.io/github/markalence/rafiki?branch=master)
 
+![rafiki](https://user-images.githubusercontent.com/47977629/68620070-6a870480-04d5-11ea-8d26-32f9a7cf6717.png)
+
 ## Project members:
 * Noah Savadier
 * Daniel Hewlett
