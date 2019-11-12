@@ -66,14 +66,14 @@ The scenario view of this project currently includes three agents. The Rafiki sy
 
 Currently, the user is firstly provided with the functionality to register and login into the Rafiki application. The user is secondly able to post questions about currently posted course events. Furthermore, the user can scan QR codes which will in future allow them to check in to course events using provided QR codes and potentially earn them course points. Users may now also see answers to posted questions. Users also receive push notifications about certain events and can observe all upcoming events by subscribing to a course.
 
-Furthermore tutors are now comprised into the application and can register/login. The functionality provided to them includes viewing posted questions and answering them.
+Furthermore tutors are now comprised into the application and can register/login. The functionality provided to them includes viewing posted questions and answering them. As of release 4, tutors can also create announcements and modify/delete upcoming events.
 
 
 ### Process view: Activity diagram
 ![Activity Diagram](https://user-images.githubusercontent.com/47977629/68648745-d7c48500-0529-11ea-8262-339b35fd8ee5.png)
 
 
-The above activity diagram is a graphical representation of process flow, from activity to activity, of the current functionality of the Rafiki Android mobile application. 
+The above activity diagram is a graphical representation of process flow, from activity to activity, of the current functionality of the Rafiki Android mobile application. Operations exclusive to students are outlined in blue and operations exclusive to tutors are outlined in red.
 
 Upon opening the application, the user is intuitively presented with the option of either registering or logging into Rafiki. If registration is selected the user is prompted to fill in their personal information. If the registration is successful the user is taken to the home screen. Similarly if the user chooses login and logs in successfully, they are taken to the home screen.  
 
@@ -83,13 +83,18 @@ If the user chooses question services then they will provided with the related t
 
 Users can now post/answer/observe posted questions relevant to the course.
 
+With the addition of tutors, a user may register as a tutor and can answer questions, create announcements and modify/delete events.
+
 ### Logical view: Class diagram
 
 The logical view of the system is concerned with the overall functionality that is provided to the user from a class perspective.
 
-![Class diagram](https://user-images.githubusercontent.com/47977629/68648747-d85d1b80-0529-11ea-9ee2-efa59a7d0b1e.png)
+![Class diagram (2)](https://user-images.githubusercontent.com/47977629/68649612-c7ada500-052b-11ea-8209-d0b27a1e0d22.png)
+
 
 
 As observed in the diagram above, the student class is at the core of functionality.The statistic class exists solely due to the existence of the student class. However, the event, question, location and QR code elements are independent of the student class and exist one their own. The event, questions, location and QR code classes all have some form of relation to the statistics class due to the fact that a student attending course events and posting and answering questions will reflect on their profile.
+
+As of release 4, a tutor class now exists that has one-to-many relationships with question, announcement and events a tutor can answer many questions, make multiple announcements and interact with multiple events.
 
 
